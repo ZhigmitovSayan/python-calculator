@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+broken.py
+main_before.py
