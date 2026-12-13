@@ -27,7 +27,7 @@ def average(numbers: list) -> float:
 # Вывод главного меню
 
 def show_menu():
-    print("\n=== КОНСОЛЬНЫЙ КАЛЬКУЛЯТОР ===")
+    print("\n=== КОНСОЛЬНЫЙ КАЛЬКУЛЯТОР PYTHON ===")
     print("1 — Сложение")
     print("2 — Вычитание")
     print("3 — Умножение")
