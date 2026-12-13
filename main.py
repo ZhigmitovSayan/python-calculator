@@ -33,6 +33,7 @@ def show_menu():
     print("3 — Умножение")
     print("4 — Деление")
     print("5 — Среднее арифметическое")
+    print("6 — Помощь")
     print("0 — Выход")
 
 
@@ -47,12 +48,17 @@ def main():
 
     while True:
         show_menu()
+
         choice = input("Выберите номер операции: ").strip()
 
         if choice == "0":
             print("Программа завершена.")
             break
-
+        if choice == "6":
+            print("Выберите номер нужной операции.")
+            print("Для среднего вводите числа через пробел.")
+            print("Для выхода введите 0.")
+            continue
         if choice not in operations and choice != "5":
             print("Ошибка: неверный пункт меню.")
             continue
