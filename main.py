@@ -60,7 +60,7 @@ def main():
             print("Для выхода введите 0.")
             continue
         if choice not in operations and choice != "5":
-            print("Ошибка: неверный пункт меню.")
+            print("Ошибка: неверный пункт меню. Введите номер от 0 до 6.")
             continue
 
         try:
