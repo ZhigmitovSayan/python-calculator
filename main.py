@@ -47,7 +47,7 @@ def main():
 
     while True:
         show_menu()
-        choice = input("Выберите операцию: ").strip()
+        choice = input("Выберите номер операции: ").strip()
 
         if choice == "0":
             print("Программа завершена.")
