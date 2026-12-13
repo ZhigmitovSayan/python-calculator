@@ -1,0 +1,15 @@
+INFO Application started
+INFO Menu opened
+INFO Addition completed
+INFO Subtraction completed
+WARNING Invalid menu choice
+INFO Multiplication completed
+ERROR Division by zero
+INFO Average calculated
+WARNING Empty input
+INFO Help displayed
+ERROR Invalid number
+WARNING Unknown operation
+INFO Tests completed
+WARNING Repeated input
+ERROR Calculation failed

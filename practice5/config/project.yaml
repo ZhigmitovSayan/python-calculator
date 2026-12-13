@@ -1,0 +1,10 @@
+name: Python Console Calculator
+version: "1.0"
+developer: ZhigmitovSayan
+features:
+  - add
+  - subtract
+  - multiply
+  - divide
+  - average
+debug: false

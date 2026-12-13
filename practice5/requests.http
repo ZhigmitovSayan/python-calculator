@@ -1,0 +1,9 @@
+GET http://localhost:8000/
+
+###
+
+GET http://localhost:8000/data.json
+
+###
+
+GET http://localhost:8000/missing.json
