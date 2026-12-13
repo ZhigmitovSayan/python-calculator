@@ -50,5 +50,20 @@
             }
         }
     </script>
+<section id="security-demo">
+    <h2>Проверка защиты от XSS</h2>
+    <label for="comment">Комментарий:</label>
+    <input id="comment" type="text">
+    <button onclick="showComment()">Показать</button>
+    <p id="comment-result"></p>
+</section>
+
+<script>
+function showComment() {
+    const comment = document.getElementById("comment").value;
+    document.getElementById("comment-result").textContent = comment;
+}
+</script>
 </body>
 </html>
+
